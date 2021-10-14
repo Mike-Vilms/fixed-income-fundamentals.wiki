@@ -1,1 +1,3 @@
-Welcome to the fixed-income-fundamentals wiki!
+# Fixed Income Fundamentals
+
+## Types of Fixed Income
